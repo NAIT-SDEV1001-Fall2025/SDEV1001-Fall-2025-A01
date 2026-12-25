@@ -13,7 +13,7 @@ colorama==0.4.6
 colorlog==6.10.1
 Django==5.2.2
 docxcompose==1.4.0
-docxtpl==0.19.1
+docform>=1.1.0
 filelock==3.20.0
 fsspec==2025.9.0
 future==1.0.0
